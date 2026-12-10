@@ -1,10 +1,11 @@
 Copyright (c) 2026 MMEGAAAA. All rights reserved.
 
 The source code of Rail Dash (index.html) is owned by MMEGAAAA.
-You may play the game at https://mmegaaaa.github.io/rail-dash/ and view the code on GitHub.
+You may download the game from https://github.com/MMEGAAAA/rail-dash/releases,
+play it, and view the code on GitHub.
 You may NOT copy, modify, re-publish, distribute or sell this code, in whole or in part,
 without written permission from the owner.
 
-Third-party assets in the models/ folder are released under CC0 1.0 (public domain)
+Third-party assets in the download's models/ folder are released under CC0 1.0 (public domain)
 by their authors (Kenney, Quaternius, Poly Haven); see the license file in each folder.
 three.js and MediaPipe are loaded from public CDNs under their own open-source licenses.
