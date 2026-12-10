@@ -4,14 +4,20 @@ Run along the train tracks, jump onto trains, duck under bars and collect coins 
 Your webcam watches you: **lean left/right** to switch lanes, **jump** to jump, **crouch** to duck.
 No camera? Arrow keys work too.
 
-### ▶️ [Play Rail Dash in your browser](https://mmegaaaa.github.io/rail-dash/)
+## ⬇️ [Download Rail Dash for Mac](https://github.com/MMEGAAAA/rail-dash/releases/latest)
+
+1. Download **Rail-Dash-Mac.zip** from the [latest release](https://github.com/MMEGAAAA/rail-dash/releases/latest) and unzip it.
+2. Right-click **Play Rail Dash.command** → **Open** (only the first time).
+3. The game opens in your browser — click **Start camera & play** or **Play with keyboard**.
+
+Needs an internet connection (the 3D engine and the body-tracking AI load online).
 
 ## Features
-- Body tracking with your webcam (runs fully in your browser, the video never leaves your device)
+- Body tracking with your webcam (runs fully on your Mac — the video never leaves your device)
 - Ramps, train roofs and moving trains you can jump between
 - 12 unlockable characters (levels 5 – 100)
 - A dog that chases you if you keep bumping into trains 🐕
-- Coins, gems, stars, levels that get harder over time
+- Coins, gems, stars and levels that get harder over time
 
 ## Controls
 | Action | Camera | Keyboard |
@@ -22,13 +28,16 @@ No camera? Arrow keys work too.
 | Pause | — | P / Esc |
 | Sound on/off | — | M |
 
+## Built with
+JavaScript · [three.js](https://threejs.org) (3D graphics) · [MediaPipe](https://ai.google.dev/edge/mediapipe) (AI body tracking) · Web Audio
+
+The game code is in [`index.html`](index.html). The 3D models are included in the download.
+
 ## Credits
 3D models and textures are free CC0 (public domain) assets — thank you!
 - [Kenney](https://kenney.nl) — Train Kit, City Kit Commercial, City Kit Roads
 - [Quaternius](https://quaternius.com) — Ultimate Animated Character Pack, Ultimate Animated Animals
 - [Poly Haven](https://polyhaven.com) — sky HDRI and ground textures
-- [three.js](https://threejs.org) and [MediaPipe](https://ai.google.dev/edge/mediapipe) power the 3D graphics and body tracking
 
 ## License
-© 2026 MMEGAAAA. **All rights reserved.** You may play the game, but you may not copy, re-upload or sell the game code. See [LICENSE](LICENSE).
-The third-party CC0 assets in `models/` keep their own licenses (see the license file in each folder).
+© 2026 MMEGAAAA. **All rights reserved.** You may download and play the game, but you may not copy, re-upload or sell it. See [LICENSE](LICENSE).
