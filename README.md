@@ -4,6 +4,10 @@ Run along the train tracks, jump onto trains, duck under bars and collect coins 
 Your webcam watches you: **lean left/right** to switch lanes, **jump** to jump, **crouch** to duck.
 No camera? Arrow keys work too.
 
+## ▶️ [Play Rail Dash in your browser](https://rail-dash-mmega.netlify.app)
+
+Works in Chrome, Edge and Safari on a computer. Allow the camera, or click **Play with keyboard**.
+
 ## ⬇️ [Download Rail Dash for Mac](https://github.com/MMEGAAAA/rail-dash/releases/latest)
 
 1. Download **Rail-Dash-Mac.zip** from the [latest release](https://github.com/MMEGAAAA/rail-dash/releases/latest) and unzip it.
