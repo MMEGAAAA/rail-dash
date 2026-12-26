@@ -1,7 +1,7 @@
 # 🚆 Rail Dash — a camera-controlled runner
 
 Run along the train tracks, jump onto trains, duck under bars and collect coins — **using your body**.
-Your webcam watches you: **lean left/right** to switch lanes, **jump** to jump, **crouch** to duck.
+Your webcam watches you: **step left or right** to switch lanes, **jump** to jump, **crouch** to duck.
 No camera? Arrow keys work too.
 
 ## ▶️ [Play Rail Dash in your browser](https://rail-dash-mmega.netlify.app)
@@ -17,8 +17,11 @@ Works in Chrome, Edge and Safari on a computer. Allow the camera, or click **Pla
 Needs an internet connection (the 3D engine and the body-tracking AI load online).
 
 ## Features
-- Body tracking with your webcam (runs fully on your Mac — the video never leaves your device)
+- Body tracking with your webcam (runs fully on your computer — the video never leaves your device)
+- Quick jump and crouch detection, also in dim light and from different distances
+- A short practice before the first run, and an automatic pause when you walk out of view
 - Ramps, train roofs and moving trains you can jump between
+- Crouch bars, gold rings to jump through and bonus points for close calls
 - 12 unlockable characters (levels 5 – 100)
 - A dog that chases you if you keep bumping into trains 🐕
 - Coins, gems, stars and levels that get harder over time
@@ -26,11 +29,16 @@ Needs an internet connection (the 3D engine and the body-tracking AI load online
 ## Controls
 | Action | Camera | Keyboard |
 |---|---|---|
-| Change lane | Lean / step left or right | ← → |
+| Change lane | Step left or right | ← → |
 | Jump | Jump | ↑ or Space |
 | Duck / roll | Crouch | ↓ |
-| Pause | — | P / Esc |
+| Pause | Walk out of view | P / Esc |
+| Continue | Both hands up | P / Esc |
 | Sound on/off | — | M |
+
+## Tips for the camera
+- Stand about 2 big steps away, so the camera sees your head and your hips.
+- On a Mac, turn off **Center Stage** (green camera icon in the menu bar): it moves the picture while you jump.
 
 ## Built with
 JavaScript · [three.js](https://threejs.org) (3D graphics) · [MediaPipe](https://ai.google.dev/edge/mediapipe) (AI body tracking) · Web Audio
