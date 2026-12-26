@@ -4,7 +4,7 @@ Run along the train tracks, jump onto trains, duck under bars and collect coins 
 Your webcam watches you: **step left or right** to switch lanes, **jump** to jump, **crouch** to duck.
 No camera? Arrow keys work too.
 
-## ▶️ [Play Rail Dash in your browser](https://rail-dash-mmega.netlify.app)
+## ▶️ [Play Rail Dash in your browser](https://mmegaaaa.github.io/rail-dash/)
 
 Works in Chrome, Edge and Safari on a computer. Allow the camera, or click **Play with keyboard**.
 
@@ -43,7 +43,7 @@ Needs an internet connection (the 3D engine and the body-tracking AI load online
 ## Built with
 JavaScript · [three.js](https://threejs.org) (3D graphics) · [MediaPipe](https://ai.google.dev/edge/mediapipe) (AI body tracking) · Web Audio
 
-The game code is in [`index.html`](index.html). The 3D models are included in the download.
+The game code is in [`index.html`](index.html). The 3D models are in [`models`](models).
 
 ## Credits
 3D models and textures are free CC0 (public domain) assets — thank you!
